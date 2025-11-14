@@ -1,0 +1,4 @@
+*.log
+/daemon/
+.env
+node_modules
